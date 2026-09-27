@@ -1,0 +1,83 @@
+:root {
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --ink: #132033;
+  --muted: #5b6b80;
+  --line: #e6edf5;
+  --brand: #1f6feb;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.page-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.page-title h2 { margin: 0; font-size: 22px; }
+.page-title p { margin: 4px 0 0; color: var(--muted); }
+
+.stat-card .ant-statistic-title { color: var(--muted); }
+.kanban-board {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 12px;
+  align-items: flex-start;
+}
+.kanban-col {
+  min-width: 240px;
+  max-width: 260px;
+  background: #eef3f9;
+  border-radius: 12px;
+  padding: 10px;
+}
+.kanban-col h4 {
+  margin: 0 0 10px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+}
+.kanban-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 3px rgba(20, 40, 70, 0.06);
+  cursor: grab;
+}
+.kanban-card:active { cursor: grabbing; }
+.kanban-card .meta { color: var(--muted); font-size: 12px; margin-top: 6px; }
+
+.auth-wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(900px 420px at 10% 0%, #d7e6ff 0%, transparent 50%),
+    radial-gradient(700px 400px at 100% 20%, #d9f3ea 0%, transparent 45%),
+    #f4f7fb;
+}
+.auth-card {
+  width: 420px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 16px 50px rgba(20, 40, 80, 0.08);
+}
+.auth-card h1 { margin: 0 0 8px; font-size: 24px; }
+.auth-card .sub { color: var(--muted); margin-bottom: 24px; }
+
+.insight-item {
+  padding: 10px 12px;
+  background: #f6f9fc;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
