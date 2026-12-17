@@ -49,6 +49,7 @@ def build_analytics(db: Session, user_id: int, start: datetime | None, end: date
 
     def reached_interview(a: Application) -> bool:
         return a.status in INTERVIEW_STATUSES or a.status in {"offer", "accepted"} or a.id in interviewed_ids
+    
     applied_n = sum(1 for a in scoped if a.status != "wishlist")
     contacted_n = sum(1 for a in scoped if a.status not in {"wishlist", "applied"})
     interview_n = sum(1 for a in scoped if reached_interview(a))
